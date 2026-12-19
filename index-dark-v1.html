@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Diksha Patidar — Software Developer | Conversational AI, RAG &amp; LLMs</title>
+<meta name="description" content="Portfolio of Diksha Patidar, Software Developer working on Conversational AI, RAG and LLMs with Python, LangChain and Azure. Pune / Remote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#070812;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14);--text:#f4f6ff;--muted:#c3c9e6;--a:#7c5cff;--b:#00d4ff;--c:#ff5ca8}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(600px 400px at 15% 10%,rgba(124,92,255,.45),transparent 60%),radial-gradient(700px 450px at 85% 20%,rgba(0,212,255,.32),transparent 60%),radial-gradient(600px 500px at 50% 90%,rgba(255,92,168,.25),transparent 60%),#070812}
+#net{position:fixed;inset:0;z-index:-1;opacity:.55}
+a{color:#8fe3ff}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,8,18,.65);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:16px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:1.05rem;color:var(--text);text-decoration:none}
+.logo span{background:linear-gradient(90deg,var(--b),var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav ul{display:flex;gap:18px;list-style:none;flex-wrap:wrap}
+nav ul a{color:var(--muted);text-decoration:none;font-size:.93rem;font-weight:500}
+nav ul a:hover,nav ul a:focus{color:#fff}
+.hero{padding:96px 0 72px;text-align:center}
+.badge{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-family:'JetBrains Mono',monospace;font-size:.82rem;color:#bfefff}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:1.05;margin:22px 0 14px;font-weight:800;letter-spacing:-.02em}
+h1 .grad{background:linear-gradient(90deg,var(--b),var(--a),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tagline{font-size:clamp(1.05rem,2.6vw,1.35rem);color:var(--muted);max-width:760px;margin:0 auto}
+.loc{margin-top:14px;color:#bfefff;font-weight:600}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;padding:13px 26px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--line);color:var(--text);background:var(--card);transition:transform .2s,box-shadow .2s}
+.btn:hover,.btn:focus{transform:translateY(-2px);box-shadow:0 10px 30px rgba(124,92,255,.35)}
+.btn.primary{background:linear-gradient(90deg,var(--a),var(--b));color:#fff;border:none}
+section{padding:56px 0}
+h2{font-size:clamp(1.7rem,4vw,2.3rem);margin-bottom:8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin-bottom:28px;max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;backdrop-filter:blur(12px);transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(0,212,255,.55)}
+.card h3{margin-bottom:10px;font-size:1.12rem}
+.card p,.card li{color:var(--muted)}
+.card ul{padding-left:18px}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.chip{padding:6px 13px;border-radius:999px;background:rgba(124,92,255,.18);border:1px solid rgba(124,92,255,.45);font-size:.87rem;font-weight:600;color:#e6e2ff}
+.meta{font-family:'JetBrains Mono',monospace;font-size:.85rem;color:#8fe3ff;margin-bottom:8px}
+.status{display:inline-block;padding:3px 11px;border-radius:999px;background:rgba(255,92,168,.18);border:1px solid rgba(255,92,168,.5);color:#ffd3e8;font-size:.8rem;font-weight:700;margin-bottom:10px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+footer{padding:44px 0 56px;text-align:center;color:var(--muted);border-top:1px solid var(--line);margin-top:30px}
+.contact{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<nav aria-label="Main"><div class="wrap"><a class="logo" href="#top">Diksha <span>Patidar</span></a><ul><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#projects">Projects</a></li><li><a href="#education">Education</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<header class="hero wrap" id="top">
+<span class="badge">✦ Conversational AI · RAG · LLMs</span>
+<h1>Hi, I'm <span class="grad">Diksha Patidar</span></h1>
+<p class="tagline">Software Developer | Conversational AI | RAG &amp; LLMs — building intelligent voice and chat experiences with Python, LangChain and Azure.</p>
+<p class="loc">📍 Pune, India · Open to Pune / Remote roles</p>
+<div class="cta"><a class="btn primary" href="#projects">View Projects</a><a class="btn" href="https://www.linkedin.com/in/dikshapatidar2002/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="mailto:dikshapatidar633@gmail.com?subject=Resume%20request%20—%20Diksha%20Patidar">Resume on Request</a></div>
+</header>
+<main class="wrap">
+<section id="about" class="reveal"><h2>About</h2><p class="sub">I build Conversational AI systems for banking IVR — combining LLM-powered understanding with dependable backend engineering. My work spans RAG pipelines over enterprise knowledge, intent classification, gRPC streaming services, and FastAPI/Django backends on Microsoft Azure, turning GenAI capabilities into reliable, production-ready voice and chat experiences.</p></section>
+<section id="skills" class="reveal"><h2>Skills</h2><p class="sub">Grouped by focus area.</p><div class="grid">
+<article class="card"><h3>🤖 AI / GenAI</h3><div class="chips"><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">LLMs</span><span class="chip">Azure OpenAI</span><span class="chip">Azure AI Search</span><span class="chip">Prompt Engineering</span><span class="chip">Embeddings / Vector Search</span></div></article>
+<article class="card"><h3>⚙️ Backend</h3><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Django</span><span class="chip">gRPC</span><span class="chip">REST APIs</span></div></article>
+<article class="card"><h3>☁️ Data &amp; Cloud</h3><div class="chips"><span class="chip">SQL Server</span><span class="chip">PostgreSQL</span><span class="chip">Microsoft Azure</span></div></article>
+<article class="card"><h3>💻 Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">HTML/CSS</span></div></article>
+</div></section>
+<section id="experience" class="reveal"><h2>Experience</h2><div class="grid"><article class="card"><p class="meta">Apr 2025 — Present</p><h3>Software Developer · Tudip Technologies</h3><ul><li>Building Conversational AI for banking IVR experiences</li><li>gRPC streaming for real-time voice interactions</li><li>Intent classification for caller requests</li><li>RAG pipeline grounding responses in enterprise knowledge</li><li>Python backend services integrated with Azure AI services</li></ul></article></div></section>
+<section id="projects" class="reveal"><h2>Projects</h2><div class="grid">
+<article class="card"><span class="status">Professional work</span><h3>Conversational AI for Banking IVR</h3><p>Voice-first conversational system for banking callers: intent classification, gRPC streaming, and a RAG pipeline using Azure OpenAI and Azure AI Search to answer from approved knowledge sources. Built as part of my role at Tudip Technologies.</p><div class="chips"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">RAG</span><span class="chip">Azure OpenAI</span><span class="chip">gRPC</span></div></article>
+<article class="card"><span class="status">In progress</span><h3>Banking FAQ RAG Chatbot</h3><p>A demo chatbot answering common banking FAQs with retrieval-augmented generation over sample data. Currently in progress — not a live product.</p><div class="chips"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">Embeddings</span><span class="chip">Vector Search</span></div></article>
+</div></section>
+<section id="education" class="reveal"><h2>Education &amp; Certifications</h2><div class="grid">
+<article class="card"><h3>🎓 Education</h3><ul><li><strong>MCA</strong> — IPS Academy, Indore (2024) · CGPA 8.2</li><li><strong>B.Sc. Computer Science</strong> (2022) · CGPA 7.8</li></ul></article>
+<article class="card"><h3>🏅 Certifications</h3><ul><li>IBM Data Science</li><li>Python Bootcamp</li></ul></article>
+</div></section>
+<section id="contact" class="reveal" style="text-align:center"><h2>Let's Connect</h2><p class="sub" style="margin-left:auto;margin-right:auto">Open to Software, Backend and AI Developer roles in Pune or Remote.</p><div class="contact"><a class="btn primary" href="https://www.linkedin.com/in/dikshapatidar2002/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Diksha-Patidar" target="_blank" rel="noopener">GitHub</a><a class="btn" href="mailto:dikshapatidar633@gmail.com">dikshapatidar633@gmail.com</a></div></section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Diksha Patidar · Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</div></footer>
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const c=document.getElementById('net'),x=c.getContext('2d');let W,H,pts=[];
+function size(){W=c.width=innerWidth;H=c.height=innerHeight;const n=Math.min(70,Math.floor(W/18));pts=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35}))}
+size();addEventListener('resize',size);
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function tick(){x.clearRect(0,0,W,H);for(const p of pts){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;x.beginPath();x.arc(p.x,p.y,1.6,0,7);x.fillStyle='rgba(140,220,255,.8)';x.fill()}
+for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){x.beginPath();x.moveTo(a.x,a.y);x.lineTo(b.x,b.y);x.strokeStyle='rgba(124,92,255,'+(0.28*(1-d/130))+')';x.stroke()}}
+if(!reduced)requestAnimationFrame(tick)}
+tick();
+</script>
+</body>
+</html>
