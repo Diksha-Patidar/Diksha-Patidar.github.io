@@ -1,0 +1,31 @@
+name: Generate thumbnail PNGs
+
+on:
+  push:
+    paths:
+      - "og-image.svg"
+      - "favicon.svg"
+      - ".github/workflows/thumbnail-pngs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install librsvg
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+      - name: Convert SVG thumbnails to PNG
+        run: |
+          rsvg-convert -w 1200 -h 630 og-image.svg -o og-image.png
+          rsvg-convert -w 512 -h 512 favicon.svg -o favicon.png
+      - name: Commit PNGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add og-image.png favicon.png
+          git diff --cached --quiet || git commit -m "Generate og-image.png and favicon.png from SVG"
+          git push
